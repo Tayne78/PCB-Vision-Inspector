@@ -1,0 +1,49 @@
+# Virtual environment
+venv/
+ENV/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs (large files, regeneratable)
+outputs/
+runs/
+
+# YOLO cache files
+*.cache
+labels.cache
+
+# Dataset (available on Roboflow, no need to upload)
+data/
+
+# Downloaded pretrained weights (will be auto-downloaded)
+yolov5*.pt
+yolo*.pt
+
+# Temporary/result files
+*.log
+result*.jpg
+result*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Distribution
+build/
+dist/
+*.egg-info/
