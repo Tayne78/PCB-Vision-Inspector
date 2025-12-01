@@ -5,7 +5,7 @@ PCB-Vision-Inspector: Inspection Module
 Real-time PCB defect detection with PASS/FAIL overlay.
 
 Author: Thomas K.
-Date: November 2025
+Date: December 2025
 License: MIT
 """
 
@@ -71,7 +71,7 @@ class PCBInspector:
     def __init__(
         self,
         weights_path: str,
-        confidence_threshold: float = 0.5,
+        confidence_threshold: float = 0.45,
         iou_threshold: float = 0.45,
         device: Optional[str] = None
     ):
